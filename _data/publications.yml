@@ -1,7 +1,18 @@
+- title: 'How Banzhaf Makes a Victor: Curing a Distortion Paradox in Weighted Voting'
+  authors: 'Jakob de Raaij, [Moon Duchin](https://mggg.org/people/mduchin/), [Ariel D. Procaccia](https://procaccia.info), [Jamie Tucker-Foltz](https://jamie.tuckerfoltz.com)'
+  citation: "*EC '26*"
+  link: '/Banzhaf-Makes-A-Victor.pdf'
+  # excerpt: " "
+- title: 'The Structure of Bridging'
+  authors: 'Jakob de Raaij, [Carter Blair](https://cartgr.github.io), [Ariel D. Procaccia](https://procaccia.info), [Max Rubin-Toles](https://maxrubintoles.github.io), [Nisarg Shah](http://www.cs.toronto.edu/~nisarg/), [Michelle Si](https://sites.google.com/g.harvard.edu/msi/), [Serena L. Wang](https://serenalwang.com) '
+  citation: "*EC '26*"
+  link: '/Structure-of-Bridging.pdf'
+  # excerpt: " "
 - title: 'Does Representation Guarantee Welfare?'
   authors: 'Jakob de Raaij, [Ariel D. Procaccia](https://procaccia.info), [Alexandros Psomas](https://www.alexpsomas.com)'
-  citation: "*NeurIPS '25* (forthcoming)"
+  citation: "*NeurIPS '25*"
   link: '/Does-Representation-Guarantee-Welfare.pdf'
+  poster-link: '/Does-Representation-Guarantee-Welfare-Poster.pdf'
   excerpt: "Citizens' assemblies gain legitimacy by being representative of the underlying population. We show that assemblies that aren't just representative with respect to each single feature (the current common practice) but also representative with respect to intersections between features come with significantly better guarantees on their ability to optimize welfare for the underlying population. We empirically find that such assemblies can be selected in real-world citizen assemblies from the pools of volunteers."
 - title: "A Lower bound for Howard's Algorithm for Deterministic MDPs with Mean-payoff Objectives"
   authors: '[Ali Asadi](https://ali-asadi.com), [Krishnendu Chatterjee](https://pub.ista.ac.at/~kchatterjee/), Jakob de Raaij'
