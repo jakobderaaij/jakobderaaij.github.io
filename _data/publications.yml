@@ -1,3 +1,13 @@
+- title: 'Broad Representation from Narrow Observations'
+  authors: 'Jakob de Raaij, [Ariel D. Procaccia](https://procaccia.info)'
+  citation: "*AAAI '27* (forthcoming)"
+  link: "/proportionality-sampling.pdf"
+  # excerpt: 
+- title: 'The Complexity of Justified Representation with Additive Utilities'
+  authors: '[Carmel Baharav](https://www.carmelbaharav.com), Jakob de Raaij, Agnès Totschnig'
+  citation: "*WINE '26*"
+  link: "/JR-Additive-Utils.pdf"
+  # excerpt: 
 - title: 'How Banzhaf Makes a Victor: Curing a Distortion Paradox in Weighted Voting'
   authors: 'Jakob de Raaij, [Moon Duchin](https://mggg.org/people/mduchin/), [Ariel D. Procaccia](https://procaccia.info), [Jamie Tucker-Foltz](https://jamie.tuckerfoltz.com)'
   citation: "*EC '26*"
